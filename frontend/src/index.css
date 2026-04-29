@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #f5f7f5;
+    color: #1a1a2e;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-hh-blue text-white font-semibold px-5 py-2.5 rounded-2xl hover:bg-blue-600 transition-all cursor-pointer shadow-md hover:shadow-lg hover:-translate-y-0.5 text-sm;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center bg-white text-hh-blue font-semibold px-5 py-2.5 rounded-2xl border border-hh-blue/20 hover:bg-hh-blue/5 transition-all cursor-pointer text-sm;
+  }
+  .btn-peach {
+    @apply inline-flex items-center justify-center bg-hh-peach text-white font-semibold px-5 py-2.5 rounded-2xl hover:opacity-90 transition-all cursor-pointer shadow-md hover:shadow-lg hover:-translate-y-0.5 text-sm;
+  }
+  .card {
+    @apply bg-white rounded-3xl shadow-sm border border-gray-100/80 p-6;
+  }
+  .card-teal {
+    @apply rounded-3xl p-6;
+    background: linear-gradient(135deg, #d4f0e8 0%, #a8e4d0 100%);
+  }
+  .card-peach {
+    @apply rounded-3xl p-6;
+    background: linear-gradient(135deg, #fde8d8 0%, #f8c9a8 100%);
+  }
+  .input {
+    @apply w-full border border-gray-200 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-hh-blue/30 focus:border-hh-blue/50 bg-white placeholder-gray-400 transition-all;
+  }
+  .input {
+    @apply w-full border border-gray-200 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-hh-blue/30 focus:border-hh-blue/50 bg-white placeholder-gray-400 transition-all;
+  }
+  .label {
+    @apply block text-sm font-semibold text-gray-700 mb-1.5;
+  }
+  .pill-tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-white border border-gray-200 text-gray-700 cursor-pointer hover:border-hh-blue/50 transition-all;
+  }
+  .pill-tag-active {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-white border-2 border-hh-blue text-hh-blue cursor-pointer;
+  }
+}
